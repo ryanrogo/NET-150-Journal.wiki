@@ -1,15 +1,11 @@
 ### Lab Summary<br>
-(one sentence) summary describing what you did in the lab.
-In this lab, I used Wireshark 
+In this lab, I used Wireshark to view packets exchanged during the ping command and view source and destination MAC addresses for packets. 
 
 ### Useful Information<br>
-What is a MAC address and what are its components?
+Networked devices have a physical part called the Network Interface Card (NIC) which has a unique MAC address. A MAC address is 48 bits long and is displayed as 12 hexadecimal characters. 
 
-How to get a MAC address.
-
-What is Wireshark and how to use it. 
-
-How to find a protocol in Whireshark.
+Wireshark is a program that displays and provides information on packets that occur on a network. 
+It has display filter, where one can search and filter for specific protocols among other things.
 
 
 ### Commands<br>
