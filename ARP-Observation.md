@@ -7,6 +7,8 @@
 ## Useful Information
 
 Dumping arp cache in MacOS
+Layer 2 - MAC addresses 
+Layer 3 - IP addresses 
 
 
 ## Commands
