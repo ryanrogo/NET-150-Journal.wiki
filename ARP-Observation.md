@@ -8,7 +8,6 @@ In this lab I learned how to clear the arp cache on a computer and then capture/
 
 ## Useful Information
 
-Dumping arp cache in MacOS <br>
 Layer 2 - MAC addresses <br>
 Layer 3 - IP addresses <br>
 
