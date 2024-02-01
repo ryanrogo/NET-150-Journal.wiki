@@ -20,7 +20,7 @@ Layer 3 - IP addresses <br>
     arp -d  -  This will dump the arp cache although it may require administrator privileges.
 
 - ### MacOS
-    arp -ad  -   The _ad_ will delete all entries in the arp table, requires elevated privileges (sudo arp -ad) <br>
-    ifconfig  -  
+    arp -ad  -   The _-ad_ will delete all entries in the arp table, requires elevated privileges (sudo arp -ad). <br>
+    ifconfig  -  essentially the same thing as the _ipconfig_ command.
 
 
