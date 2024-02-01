@@ -5,7 +5,7 @@ In this lab I learned how to clear the arp cache on a computer and then capture/
 ## Lab Questions
 
 - ### How to dump your arp cache in linux
-    Open a terminal
+    Open a terminal and depending on the version of linux commands will differ. On newer versions the command _ip -s -s neigh flush all_   will flush every entry in the arp cache. On older versions one can use the _arp_ command, but this only allows for one IP address to be cleared at a time. With this command, one lists the cache with the _-n_ flag and can remove an address like _-d_. Example: arp -d 192.168.3.50
 
 ## Useful Information
 
