@@ -4,7 +4,8 @@ In this lab I learned how to clear the arp cache on a computer and then capture/
 
 ## Lab Questions
 
-- ### How to dump your arp cache in linux (see videos from module 2) in linux
+- ### How to dump your arp cache in linux
+    Open a terminal
 
 ## Useful Information
 
