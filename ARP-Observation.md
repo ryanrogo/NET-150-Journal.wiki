@@ -11,5 +11,5 @@ Dumping arp cache in MacOS
 
 ## Commands
 
-arp
+arp <br>
 ifconfig
