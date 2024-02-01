@@ -6,6 +6,6 @@ Notes from labs and lectures
 
 # Labs
 
-Lab 2-1 - [[Intro to Packet Tracer]] <br>
-Lab 2-2 - [[Observing LAN Activity]] <br>
-Lab 3-1 - [[ARP Observation]] <br>
+Lab 2-1 - [[Intro to Packet Tracer]] - 01/25/24 <br>
+Lab 2-2 - [[Observing LAN Activity]] - 01/25/24 <br> 
+Lab 3-1 - [[ARP Observation]] - 02/01/24 <br>
