@@ -3,8 +3,11 @@ In this lab I practiced pinging another computer on the same LAN and an IP addre
 
 ## Lab Questions
 
-- ### Make sure you understand ARP
+- ### Make sure you understand ARP - ARP review
+    Address resolution protocol (ARP) is 
+    
 - ### Make sure you know how to capture a packet and how to look through network traffic. 
+    Wireshark is the program used to capture all network traffic/packets that are inbound/outbound on a computers network interface. In Wireshark one can start a capture which will start logging all of the packets and can give detail information when individual packets are clicked on. It also provides a way to filter by different types of network protocols such as ARP or ICMP.
 
 ## Commands
 
