@@ -11,3 +11,4 @@ Lab 2-2 - [[Observing LAN Activity]] - 01/25/24 <br>
 Lab 3-1 - [[ARP Observation]] - 02/01/24 <br>
 Lab 3-2 - [[Exploring Broadcast Domains]] - 02/03/24 <br>
 Lab 4-1 - [[Observing ARP in Packet Tracer]] - 02/05/24 <br>
+Lab 4-2 - [[Simple Routing Lab]] - 02/05/24 <br>
