@@ -1,5 +1,5 @@
 ## Lab Summary 
-
+In this lab I learned how to set up default gateways in Packet Tracer and seeing how a packet header changes as it reaches a router.
 
 ## Lab Questions
 
