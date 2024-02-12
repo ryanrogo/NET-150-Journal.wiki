@@ -13,3 +13,4 @@ Lab 3-2 - [[Exploring Broadcast Domains]] - 02/03/24 <br>
 Lab 4-1 - [[Observing ARP in Packet Tracer]] - 02/05/24 <br>
 Lab 4-2 - [[Simple Routing Lab]] - 02/05/24 <br>
 Lab 4-3 - [[Simple 2-Network Packet Tracer Lab]] - 02/05/24 <br>
+Lab 5-1 - [[Routing Lab]] - 02/12/24 <br>
