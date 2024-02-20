@@ -14,3 +14,4 @@ Lab 4-1 - [[Observing ARP in Packet Tracer]] - 02/05/24 <br>
 Lab 4-2 - [[Simple Routing Lab]] - 02/05/24 <br>
 Lab 4-3 - [[Simple 2-Network Packet Tracer Lab]] - 02/05/24 <br>
 Lab 5-1 - [[Routing Lab]] - 02/12/24 <br>
+Lab 6-2 - [[Classful Subnetting]] - 02/20/24 <br>
