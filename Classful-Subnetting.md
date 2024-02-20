@@ -7,5 +7,5 @@
 
 
 ## Problems
-   Sometimes during this lab I would mistype the IP address on a PC and Packet Trace would crash, the solution is to save often to avoid losing progress. Once running the PDU failed and it turns out that a clock rate of a serial connection had changed which caused it to failed, after changing it back to be the same as the other router it was connected to, it worked perfectly.
+   Sometimes during this lab I would mistype the IP address on a PC and Packet Tracer would crash, the solution is to save often to avoid losing progress. Once running the PDU failed and it turns out that a clock rate of a serial connection had changed which caused it to failed, after changing it back to be the same as the other router it was connected to, it worked perfectly.
     
