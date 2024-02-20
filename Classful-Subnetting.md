@@ -1,5 +1,5 @@
 ## Lab Summary 
- In this lab I used Packet Tracer to model a /27 network with different subnets and use the RIP feature to connect routers to each other.
+ In this lab I used Packet Tracer to model a /27 network with different subnets and used the RIP feature and serial connectors to connect routers to each other.
 
 
 ## Lab Reflection
