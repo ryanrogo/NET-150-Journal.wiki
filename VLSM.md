@@ -12,4 +12,4 @@ In this lab I designed a subnetting scheme for a whole network under certain req
 
 ## Problems
 
-    When I was connecting three switches to the router, I noticed that in the router config it listed three gigabyte ethernet interfaces, but when trying to connect the wiring there was only two available. To solve this, I had to add a GLC-T module to the router and then I could use that third interface with my switch.
+   When I was connecting three switches to the router, I noticed that in the router config it listed three gigabyte ethernet interfaces, but when trying to connect the wiring there was only two available. To solve this, I had to add a GLC-T module to the router and then I could use that third interface with my switch.
