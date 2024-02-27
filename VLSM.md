@@ -3,8 +3,12 @@ In this lab I
 
 ## Lab Questions
 
-- ### How did you connect to a router?
+- ### What gave you the most difficulty?
+
+
+- ### What lessons learned do you wish to carry forward?
     
+
 
 ## Problems
 
