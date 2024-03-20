@@ -17,3 +17,5 @@ Lab 5-1 - [[Routing Lab]] - 02/12/24 <br>
 Lab 6-2 - [[Classful Subnetting]] - 02/20/24 <br>
 Lab 7-1 - [[VLSM]] - 02/27/24 <br>
 Lab 9-1 - [[Static Routing]] - 03/20/24 <br> 
+Lab 9-2 - [[Static Routing Part II]] - 03/20/24 <br>
+
