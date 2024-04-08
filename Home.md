@@ -19,5 +19,5 @@ Lab 7-1 - [[VLSM]] - 02/27/24 <br>
 Lab 9-1 - [[Static Routing]] - 03/20/24 <br> 
 Lab 9-2 - [[Static Routing Part II]] - 03/20/24 <br>
 Lab 10-1 - [[Rip Lab]] - 03/31/24 <br>
-
+Lab 11-1 - [[VLANs]] - 04/07/24 <br>
 
